@@ -1,17 +1,104 @@
 'use client'
 
 import Image from "next/image";
-import Features from "./features";
-import { FramerCarousel } from "@/components/framer-carousel";
-import FadeInSection from "@/components/ui/FadInSection";
 import { Anton } from "next/font/google";
 import CuratedContentSection from "./ContentSection";
 import BlurText from "@/components/BlurText";
+import { Timeline } from "@/components/ui/timeline";
 
 const sans = Anton({
     subsets: ['latin'],
     weight: '400',
 });
+
+export const data = [
+    {
+        title: "Hotel Indra & Biryani and Tandoori",
+        content: (
+            <div>
+                <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-lg font-normal mb-8">
+                    Pune-based local restaurant known for its signature biryani and smoky
+                    tandoori dishes.
+                </p>
+
+                <div className="grid">
+                    <Image
+                        src="https://res.cloudinary.com/diff4mm8y/image/upload/v1763020670/White_and_Black_Simple_Modern_Minimalist_Fashion_Lookbook_Photo_Collage_Presentation_8_a2puac.png"
+                        alt="Hotel Indra project"
+                        width={500}
+                        height={500}
+                        className="rounded-lg object-cover h-40 md:h-60 lg:h-[500px] w-full shadow-[0_0_24px_rgba(34,_42,_53,_0.06),_0_1px_1px_rgba(0,_0,_0,_0.05),_0_0_0_1px_rgba(34,_42,_53,_0.04),_0_0_4px_rgba(34,_42,_53,_0.08),_0_16px_68px_rgba(47,_48,_55,_0.05),_0_1px_0_rgba(255,_255,_255,_0.1)_inset]"
+                    />
+                </div>
+            </div>
+        ),
+    },
+
+    {
+        title: "Shree Goud Dry Fruits",
+        content: (
+            <div>
+                <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-lg font-normal mb-8">
+                    Store for premium dry fruits and nuts. We helped them build a strong
+                    social media presence.
+                </p>
+
+                <div className="grid">
+                    <Image
+                        src="https://res.cloudinary.com/diff4mm8y/image/upload/v1763020669/White_and_Black_Simple_Modern_Minimalist_Fashion_Lookbook_Photo_Collage_Presentation_7_ygtbno.png"
+                        alt="Shree Goud Dry Fruits project"
+                        width={500}
+                        height={500}
+                        className="rounded-lg object-cover h-40 md:h-60 lg:h-[500px] w-full shadow-[0_0_24px_rgba(34,_42,_53,_0.06),_0_1px_1px_rgba(0,_0,_0,_0.05),_0_0_0_1px_rgba(34,_42,_53,_0.04),_0_0_4px_rgba(34,_42,_53,_0.08),_0_16px_68px_rgba(47,_48,_55,_0.05),_0_1px_0_rgba(255,_255,_255,_0.1)_inset]"
+                    />
+                </div>
+            </div>
+        ),
+    },
+
+    {
+        title: "Definite.im",
+        content: (
+            <div>
+                <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-lg font-normal mb-8">
+                    This website leverages AI to help individuals with their job search and career development, focusing on optimizing resume and crafting compelling cover letters and many more.
+                </p>
+
+                <div className="grid">
+                    <Image
+                        src="https://res.cloudinary.com/diff4mm8y/image/upload/v1763020659/Aesthetic_Simple_Interior_Design_Business_Presentation_2_w2uspc.png"
+                        alt="Definite.im project"
+                        width={500}
+                        height={500}
+                        className="rounded-lg object-cover h-40 md:h-60 lg:h-[500px] w-full shadow-[0_0_24px_rgba(34,_42,_53,_0.06),_0_1px_1px_rgba(0,_0,_0,_0.05),_0_0_0_1px_rgba(34,_42,_53,_0.04),_0_0_4px_rgba(34,_42,_53,_0.08),_0_16px_68px_rgba(47,_48,_55,_0.05),_0_1px_0_rgba(255,_255,_255,_0.1)_inset]"
+                    />
+                </div>
+            </div>
+        ),
+    },
+
+    {
+        title: "AgenticWeb.io",
+        content: (
+            <div>
+                <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-lg font-normal mb-8">
+                    This webiste, AgenticWeb.io, offers a suite of AI-powered solutions designed to transform how businesses operate and engage with customers across various industries.
+                </p>
+
+                <div className="grid">
+                    <Image
+                        src="https://res.cloudinary.com/diff4mm8y/image/upload/v1763020659/Aesthetic_Simple_Interior_Design_Business_Presentation_1_gvoewj.png"
+                        alt="AgenticWeb.io project"
+                        width={500}
+                        height={500}
+                        className="rounded-lg object-cover h-40 md:h-60 lg:h-[500px] w-full shadow-[0_0_24px_rgba(34,_42,_53,_0.06),_0_1px_1px_rgba(0,_0,_0,_0.05),_0_0_0_1px_rgba(34,_42,_53,_0.04),_0_0_4px_rgba(34,_42,_53,_0.08),_0_16px_68px_rgba(47,_48,_55,_0.05),_0_1px_0_rgba(255,_255,_255,_0.1)_inset]"
+                    />
+                </div>
+            </div>
+        ),
+    },
+];
+
 
 export default function Projects() {
     return (
@@ -21,71 +108,11 @@ export default function Projects() {
                         Portfolio
                     </p> */}
 
-            <div className="relative text-center max-w-3xl mx-auto flex flex-col justify-center items-center">
-                {/* <Image
-                    src="/largeline.svg"
-                    alt="Automated Templates"
-                    width={100}
-                    height={100}
-                    //   h-108 w-85
-                    className="absolute md:hidden bottom-3 right-6 w-[200px] md:w-[500px] h-[100px] z-0"
-                /> */}
-                <Image
-                    src="/largeline.svg"
-                    alt="Automated Templates"
-                    width={100}
-                    height={100}
-                    //   h-108 w-85
-                    className="absolute hidden md:block bottom-3 right-24 md:-top-5 md:right-0 w-[200px] md:w-[500px] h-[100px] z-0"
-                />
-                <h2 className={`${sans.className} px-7 md:px-0 text-2xl md:text-4xl font-bold text-gray-900 mb-4`}>
 
-                    <BlurText
-                        text=" Our creative journey through client success"
-                        delay={150}
-                        animateBy="words"
-                        direction="top"
-                        // onAnimationComplete={handleAnimationComplete}
-                        className="text-2xl md:text-4xl text-gray-900 items-center justify-center"
-                    />
-                </h2>
-
-                {/* <h2 className={`${sans.className} relative text-2xl md:text-4xl font-bold text-gray-900 mb-4`}>
-                    <span className="relative flex flex-col md:flex-row justify-center items-center">
-                        <BlurText
-                            text="Our creative journey through"
-                            delay={150}
-                            animateBy="words"
-                            direction="top"
-                            className="text-2xl md:text-4xl text-gray-900 text-center md:ml-28 md:w-[425px]"
-                        />
-                        <span className="relative flex w-fit justify-center items-center ">
-                            <BlurText
-                                text="client success"
-                                delay={150}
-                                animateBy="words"
-                                direction="top"
-                                className="text-2xl md:text-4xl w-[300px] relative z-1 text-gray-900"
-                            />
-                            <Image
-                                src="/largeline.svg"
-                                alt="Decor"
-                                width={130}
-                                height={40}
-                                className="absolute left-1/2 -translate-x-1/2 md:right-10 bottom-0 md:-bottom-1 w-[210px] md:w-[320px] z-0 pointer-events-none select-none"
-                            />
-                        </span>
-                    </span>
-                </h2> */}
-
-                <p className="text-gray-600 px-7 md:px-0 text-sm md:text-base">
-                    Transformative digital solutions that drive real business growth
-                </p>
-            </div>
 
             {/* Project Card */}
-            <div className="bg-gradient-to-tr from-purple-100 via-blue-100 to-orange-100 shadow-xl rounded-2xl m-0 mt-2 md:mt-10 w-fit mx-auto">
-                <FramerCarousel />
+            <div className="rounded-2xl m-0 mt-2 md:mt-10 w-fit mx-auto overflow-hidden">
+                <Timeline data={data} />
             </div>
 
             <div className="">
@@ -94,5 +121,9 @@ export default function Projects() {
 
             {/* </FadeInSection > */}
         </section>
+
+        // <section>
+        //     <Timeline />
+        // </section>
     );
 }

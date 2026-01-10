@@ -12,20 +12,20 @@ export const items = [
   {
     id: 2,
     url: 'https://res.cloudinary.com/diff4mm8y/image/upload/v1763020669/White_and_Black_Simple_Modern_Minimalist_Fashion_Lookbook_Photo_Collage_Presentation_7_ygtbno.png',
-    title: 'Winter Wonderland',
-    desc: 'Seasonal café rebrand with a cozy atmosphere and winter-inspired theme.',
+    title: 'Shree Goud Dry Fruits',
+    desc: 'Store for premium dry fruits and nuts. we helped them with their social media presence.',
   },
   {
     id: 3,
     url: 'https://res.cloudinary.com/diff4mm8y/image/upload/v1763020659/Aesthetic_Simple_Interior_Design_Business_Presentation_2_w2uspc.png',
-    title: 'Winter Wonderland',
-    desc: 'Seasonal café rebrand with a cozy atmosphere and winter-inspired theme.',
+    title: 'Definite.im',
+    desc: 'This website leverages AI to help individuals with their job search and career development, focusing on optimizing resume and crafting compelling cover letters and many more.',
   },
   {
     id: 4,
     url: 'https://res.cloudinary.com/diff4mm8y/image/upload/v1763020659/Aesthetic_Simple_Interior_Design_Business_Presentation_1_gvoewj.png',
-    title: 'Winter Wonderland',
-    desc: 'Seasonal café rebrand with a cozy atmosphere and winter-inspired theme.',
+    title: 'AgenticWeb.io',
+    desc: 'This webiste, AgenticWeb.io, offers a suite of AI-powered solutions designed to transform how businesses operate and engage with customers across various industries.',
   },
 ];
 
