@@ -3,6 +3,8 @@
 import { ArrowRight, Instagram, Mail, MapPin, Phone, Waves, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { FiInstagram, FiLinkedin } from "react-icons/fi";
+import { LiaLinkedin } from "react-icons/lia";
 
 export default function Footer() {
     return (
@@ -84,19 +86,24 @@ export default function Footer() {
 
                     {/* RIGHT SOCIAL BUTTONS */}
                     <div className="flex md:flex-col items-center gap-4 justify-center">
-                        <button className="w-10 h-10 border border-zinc-700 rounded-full flex items-center justify-center hover:bg-zinc-800 transition">
-                            <Instagram size={18} />
-                        </button>
-                        <button className="w-10 h-10 border border-zinc-700 rounded-full flex items-center justify-center hover:bg-zinc-800 transition">
-                            {/* <Behance size={18} /> */}
-                            <X size={18} />
-                        </button>
-                        {/* <button className="w-10 h-10 border border-zinc-700 rounded-full flex items-center justify-center hover:bg-zinc-800 transition">
-                        <Waves size={18} />
-                        </button>
-                        <button className="w-10 h-10 border border-zinc-700 rounded-full flex items-center justify-center hover:bg-zinc-800 transition">
-                        <Waves size={18} />
-                        </button> */}
+                        <a
+                            href="https://www.instagram.com/verito.studio?cnvx=MWRhZW5mYXZ1NDZtZQ=="
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Verito Studio on Instagram"
+                            className="w-10 h-10 border border-zinc-700 rounded-full flex items-center justify-center text-gray-300 hover:text-white hover:bg-zinc-800 transition"
+                        >
+                            <FiInstagram size={18} />
+                        </a>
+                        <a
+                            href="https://www.linkedin.com/company/vertio-studio/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Verito Studio on LinkedIn"
+                            className="w-10 h-10 border border-zinc-700 rounded-full flex items-center justify-center text-gray-300 hover:text-white hover:bg-zinc-800 transition"
+                        >
+                            <FiLinkedin size={18} />
+                        </a>
                     </div>
 
 
