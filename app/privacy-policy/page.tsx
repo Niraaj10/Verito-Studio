@@ -159,7 +159,7 @@ export default function PrivacyPolicyPage() {
                   Have a question about your data or privacy?
                 </h3>
                 <p className="text-gray-600 text-sm mt-1">
-                  Email us anytime at <a href="mailto:hello@veritostudio.com" className="text-[#012cfa] font-medium hover:underline">hello@veritostudio.com</a> or review our Terms &amp; Conditions.
+                  Email us anytime at <a href="mailto:hello@veritostudio.com" className="text-[#012cfa] font-medium hover:underline">support@veritostudio.in</a> or review our Terms &amp; Conditions.
                 </p>
               </div>
 

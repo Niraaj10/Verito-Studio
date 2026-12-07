@@ -158,7 +158,7 @@ export default function TermsPage() {
                   Need clarification before starting a project?
                 </h3>
                 <p className="text-gray-600 text-sm mt-1">
-                  Reach out to us at <a href="mailto:hello@veritostudio.com" className="text-[#012cfa] font-medium hover:underline">hello@veritostudio.com</a> or read our Privacy Policy.
+                  Reach out to us at <a href="mailto:hello@veritostudio.com" className="text-[#012cfa] font-medium hover:underline">support@veritostudio.in</a> or read our Privacy Policy.
                 </p>
               </div>
 

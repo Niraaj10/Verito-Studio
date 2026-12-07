@@ -47,30 +47,40 @@ export default function Footer() {
                     </div>
 
                     {/* CENTER SECTION */}
-                    <div className="flex flex-col md:flex-row gap-4 md:gap-10 relative md:py-10 text-gray-400 ">
+                    <div className="flex flex-col md:flex-row gap-6 md:gap-10 relative md:py-10 text-gray-400">
                         {/* vertical divider */}
-                        <div className="hidden md:block absolute left-0 top-10 w-px h-[70%]  bg-zinc-800" />
+                        <div className="hidden md:block absolute left-0 top-10 w-px h-[70%] bg-zinc-800" />
 
-                        <div className="md:mx-9 text-gray-300 flex flex-col justify-start md:justify-center items-start md:items-center gap-4">
-                            
-                            <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">About Us</p>
-                            {/* <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">Resources</p> */}
-                            <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">Contact</p>
-                            {/* <p className="hover:text-white text-gray-400 transition-all duration-200 cursor-pointer">Blog</p> */}
+                        <div className="md:mx-9 text-gray-300 flex flex-col justify-start md:justify-center items-start gap-3 shrink-0">
+                            <Link href="/about" className="hover:text-white text-gray-400 transition-all duration-200">
+                                About Us
+                            </Link>
+                            <Link href="https://cal.com/verito-studio" className="hover:text-white text-gray-400 transition-all duration-200">
+                                Contact
+                            </Link>
+                            <Link href="/privacy-policy" className="hover:text-white text-gray-400 transition-all duration-200">
+                                Privacy Policy
+                            </Link>
+                            <Link href="/terms" className="hover:text-white text-gray-400 transition-all duration-200">
+                                Terms &amp; Conditions
+                            </Link>
                         </div>
 
-                        <div className=" w-full md:mr-2.5 text-gray-300 flex flex-col justify-center items-start gap-4">
-                            <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer items-start flex gap-2">
-                                <MapPin /> Pune
+                        <div className="w-full md:mr-2.5 text-gray-300 flex flex-col justify-center items-start gap-4">
+                            <p className="hover:text-white text-gray-400 transition-all duration-200 items-start flex gap-2.5 max-w-xs leading-relaxed">
+                                <MapPin className="shrink-0 mt-1" size={18} />
+                                <span>402, Om Sai Apartment, Lane No. 5, Madhuban Society, Old Sangvi, Pimpri-Chinchwad, Maharashtra 411027</span>
                             </p>
-                            <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer flex gap-2">
-                                <Mail /> studio.verito@gmail.com
-                            </p>
+                            <a
+                                href="mailto:support@veritostudio.in"
+                                className="hover:text-white text-gray-400 transition-all duration-200 flex items-center gap-2.5"
+                            >
+                                <Mail className="shrink-0" size={18} />
+                                <span>support@veritostudio.in</span>
+                            </a>
                         </div>
-
-                        {/* Right divider */}
-                        <div className="hidden md:block absolute right-0 top-10 w-px h-[70%] bg-zinc-800" />
                     </div>
+
 
                     {/* RIGHT SOCIAL BUTTONS */}
                     <div className="flex md:flex-col items-center gap-4 justify-center">
