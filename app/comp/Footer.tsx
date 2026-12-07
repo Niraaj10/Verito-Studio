@@ -53,12 +53,12 @@ export default function Footer() {
 
                         <div className="md:mx-9 text-gray-300 flex flex-col justify-start md:justify-center items-start md:items-center gap-4">
                             <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">About Us</p>
-                            <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">Resources</p>
+                            {/* <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">Resources</p> */}
                             <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">Contact</p>
-                            <p className="hover:text-white text-gray-400 transition-all duration-200 cursor-pointer">Blog</p>
+                            {/* <p className="hover:text-white text-gray-400 transition-all duration-200 cursor-pointer">Blog</p> */}
                         </div>
 
-                        <div className=" w-full text-gray-300 flex flex-col justify-center items-start gap-4">
+                        <div className=" w-full md:mr-2.5 text-gray-300 flex flex-col justify-center items-start gap-4">
                             <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer items-start flex gap-2">
                                 <MapPin /> Pune
                             </p>
