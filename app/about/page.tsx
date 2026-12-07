@@ -377,7 +377,7 @@ export default function AboutPage() {
                                 : 'bg-white/80 text-gray-800'
                             }`}
                           >
-                            Co-Founder
+                            {member.initials === 'PS' ? 'Founder • Creative Producer' : 'Co-founder • CTO and Creative Strategist'}
                           </span>
                           <div
                             className={`w-11 h-11 rounded-xl flex items-center justify-center font-bold text-sm ${

@@ -52,6 +52,7 @@ export default function Footer() {
                         <div className="hidden md:block absolute left-0 top-10 w-px h-[70%]  bg-zinc-800" />
 
                         <div className="md:mx-9 text-gray-300 flex flex-col justify-start md:justify-center items-start md:items-center gap-4">
+                            
                             <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">About Us</p>
                             {/* <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">Resources</p> */}
                             <p className="hover:text-white text-gray-400 transition-all duration-200  cursor-pointer">Contact</p>
